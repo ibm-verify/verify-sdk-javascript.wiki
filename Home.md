@@ -4,10 +4,10 @@ When the development work is complete and the wiki page requirements have been d
 
 ## Adaptive Browser SDK
 
-### [v1.2.1](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/a2browser_v1.2.1) (in progress)
+### [v1.2.1](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/A2-Browser-SDK-v1.2.1) (in progress)
 
 ## Adaptive Privacy SDK
 
 ## Adaptive Proxy SDK
 
-### [v1.6.4](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/a2proxy_v1.6.4) (in progress)
+### [v1.6.4](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/A2-Proxy-SDK-v1.6.4) (in progress)
