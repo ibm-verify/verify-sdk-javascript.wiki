@@ -8,4 +8,4 @@ When the development work is complete and the wiki page requirements have been d
 
 ## Adaptive Proxy SDK
 
-### [v1.6.2](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/v1.6.2) (in progress)
+### [v1.6.2](https://github.com/ibm-security-verify/verify-sdk-javascript/wiki/a2proxy_v1.6.2) (in progress)
